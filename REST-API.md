@@ -1,5 +1,3 @@
-# WatchDoge - REST API
-
 ## Data
 
 ### GET /intrusions
