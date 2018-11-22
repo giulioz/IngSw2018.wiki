@@ -1,3 +1,5 @@
+Tutte le richieste vogliono il token di autenticazione come Bearer Token, altrimenti ritornano 403.
+
 ## Data
 
 ### GET /intrusions
