@@ -10,9 +10,9 @@ Ritorna lo storico di tutte le intrusioni. Imposta quelle restitute come lette.
 ```json
 [
   {
-    id: 0,
-    time: 1542913758,
-    readt: false
+    "id": 0,
+    "time": 1542913758,
+    "readt": false
   }
 ]
 ```
@@ -69,8 +69,8 @@ Richiede un nuovo token per l'autenticazione.
 
 ```json
 {
-  clientKey: "ABCD",
-  pairKey: "1234"
+  "clientKey": "ABCD",
+  "pairKey": "1234"
 }
 ```
 
