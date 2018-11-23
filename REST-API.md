@@ -11,8 +11,8 @@ Ritorna lo storico di tutte le intrusioni. Imposta quelle restitute come lette.
 [
   {
     "id": 0,
-    "time": 1542913758,
-    "readt": false
+    "date": 1542913758,
+    "notified": false
   }
 ]
 ```
