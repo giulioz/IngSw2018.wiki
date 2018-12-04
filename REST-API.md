@@ -1,5 +1,82 @@
 Tutte le richieste vogliono il token di autenticazione come Bearer Token, altrimenti ritornano 403.
 
+## Allarm
+
+### GET /allarm/state
+
+Ritorna lo stato attuale dell'allarme.
+
+**Response:** JSON
+```json
+{
+  "active": true,
+  "auto": false
+}
+```
+
+### GET /allarm/program
+
+Ritorna la programmazione impostata dell'allarme.
+
+**Response:** JSON
+```json
+{
+  "mon": [
+    {
+      "from": { "hour": 0, "minute": 0 },
+      "to": { "hour": 0, "minute": 0 }
+    },
+    ...
+  ],
+  "tue": [
+    {
+      "from": { "hour": 0, "minute": 0 },
+      "to": { "hour": 0, "minute": 0 }
+    },
+    ...
+  ],
+  "wed": [
+    {
+      "from": { "hour": 0, "minute": 0 },
+      "to": { "hour": 0, "minute": 0 }
+    },
+    ...
+  ],
+  "thu": [
+    {
+      "from": { "hour": 0, "minute": 0 },
+      "to": { "hour": 0, "minute": 0 }
+    },
+    ...
+  ],
+  "fri": [
+    {
+      "from": { "hour": 0, "minute": 0 },
+      "to": { "hour": 0, "minute": 0 }
+    },
+    ...
+  ],
+  "sat": [
+    {
+      "from": { "hour": 0, "minute": 0 },
+      "to": { "hour": 0, "minute": 0 }
+    },
+    ...
+  ],
+  "sun": [
+    {
+      "from": { "hour": 0, "minute": 0 },
+      "to": { "hour": 0, "minute": 0 }
+    },
+    ...
+  ]
+}
+```
+
+### POST /allarm/on
+### POST /allarm/off
+### POST /allarm/program
+
 ## Data
 
 ### GET /intrusions
