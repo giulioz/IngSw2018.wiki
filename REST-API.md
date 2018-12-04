@@ -25,57 +25,78 @@ Ritorna la programmazione impostata dell'allarme.
     {
       "from": { "hour": 0, "minute": 0 },
       "to": { "hour": 0, "minute": 0 }
-    },
-    ...
+    }
   ],
   "tue": [
     {
       "from": { "hour": 0, "minute": 0 },
       "to": { "hour": 0, "minute": 0 }
-    },
-    ...
+    }
   ],
   "wed": [
     {
       "from": { "hour": 0, "minute": 0 },
       "to": { "hour": 0, "minute": 0 }
-    },
-    ...
+    }
   ],
   "thu": [
     {
       "from": { "hour": 0, "minute": 0 },
       "to": { "hour": 0, "minute": 0 }
-    },
-    ...
+    }
   ],
   "fri": [
     {
       "from": { "hour": 0, "minute": 0 },
       "to": { "hour": 0, "minute": 0 }
-    },
-    ...
+    }
   ],
   "sat": [
     {
       "from": { "hour": 0, "minute": 0 },
       "to": { "hour": 0, "minute": 0 }
-    },
-    ...
+    }
   ],
   "sun": [
     {
       "from": { "hour": 0, "minute": 0 },
       "to": { "hour": 0, "minute": 0 }
-    },
-    ...
+    }
   ]
 }
 ```
 
 ### POST /allarm/on
+
+Attiva l'allarme (override modalità automatica).
+
+**Body:** nessuno
+
+**Response:** nessuno
+
 ### POST /allarm/off
+
+Attiva l'allarme (override modalità automatica).
+
+**Body:** nessuno
+
+**Response:** nessuno
+
+### POST /allarm/auto
+
+Attiva la modalità automatica per l'allarme.
+
+**Body:** nessuno
+
+**Response:** nessuno
+
 ### POST /allarm/program
+
+Imposta la programmazione per la modalità automatica.
+
+**Body:** JSON (vedi sopra)
+
+**Response:** nessuno
 
 ## Data
 
