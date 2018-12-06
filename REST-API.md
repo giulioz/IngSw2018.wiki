@@ -1,8 +1,8 @@
 Tutte le richieste vogliono il token di autenticazione come Bearer Token, altrimenti ritornano 403.
 
-## Allarm
+## Alarm
 
-### GET /allarm/state
+### GET /alarm/state
 
 Ritorna lo stato attuale dell'allarme.
 
@@ -14,7 +14,7 @@ Ritorna lo stato attuale dell'allarme.
 }
 ```
 
-### GET /allarm/program
+### GET /alarm/program
 
 Ritorna la programmazione impostata dell'allarme.
 
@@ -66,7 +66,7 @@ Ritorna la programmazione impostata dell'allarme.
 }
 ```
 
-### POST /allarm/on
+### POST /alarm/on
 
 Attiva l'allarme (override modalità automatica).
 
@@ -74,7 +74,7 @@ Attiva l'allarme (override modalità automatica).
 
 **Response:** nessuno
 
-### POST /allarm/off
+### POST /alarm/off
 
 Disattiva l'allarme (override modalità automatica).
 
@@ -82,7 +82,7 @@ Disattiva l'allarme (override modalità automatica).
 
 **Response:** nessuno
 
-### POST /allarm/auto
+### POST /alarm/auto
 
 Attiva la modalità automatica per l'allarme.
 
@@ -90,7 +90,7 @@ Attiva la modalità automatica per l'allarme.
 
 **Response:** nessuno
 
-### POST /allarm/program
+### POST /alarm/program
 
 Imposta la programmazione per la modalità automatica.
 
