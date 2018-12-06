@@ -159,6 +159,12 @@ Gira il robot a destra.
 
 ## Authentication
 
+### GET /pair
+
+Inizia un nuovo processo di autenticazione
+
+**Response:** ritorna un nuovo client key come stringa JSON
+
 ### POST /pair
 
 Richiede un nuovo token per l'autenticazione.
